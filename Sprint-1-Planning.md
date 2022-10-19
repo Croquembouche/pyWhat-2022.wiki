@@ -1,0 +1,3 @@
+# Planning Details
+
+who was here, what to do in this sprint etc...
